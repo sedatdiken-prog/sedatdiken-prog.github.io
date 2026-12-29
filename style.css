@@ -1,0 +1,29 @@
+:root{color-scheme:light;--sea:#0d6572;--deep:#083f4a;--foam:#e4f2f1;--ink:#0b2e36;--yel:#f6bd27;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Familjen Grotesk",Figtree,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.6vw,52px)}h2{font-size:clamp(27px,3.6vw,36px)}h3{font-size:21px}
+p{margin:0;max-width:62ch}
+.in{max-width:1120px;margin:auto;padding-inline:max(16px,4vw)}
+.band{padding-block:clamp(44px,7vw,84px)}
+.hero{background:#bfe0df}.hero .in{padding-block:clamp(28px,5vw,56px) 24px;display:grid;gap:16px}
+.hero p{font-size:19px}
+.hero svg{display:block;width:100%;height:clamp(230px,38vw,430px)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:8px;font-weight:700;text-decoration:none;background:var(--deep);color:#fff}
+.btn.y{background:var(--yel);color:var(--ink)}.btn.o{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+a{color:inherit}a:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.jobs{margin-top:32px;display:grid}
+.job{display:grid;grid-template-columns:190px minmax(0,1fr);gap:8px 32px;padding-block:24px;border-top:2px solid var(--foam)}
+.job>span{font-weight:600;color:var(--sea)}.job p{margin-top:6px}
+.dark{background:var(--deep);color:#fff}.foam{background:var(--foam)}.sea{background:var(--sea);color:#fff}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px 56px}
+.two h3+p,.two h2+p{margin-top:10px}.two p+.row{margin-top:20px}
+ol.steps{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:32px}
+ol.steps p{margin-top:8px}
+.sheet{background:#fff;color:var(--ink);padding:24px;border-radius:4px;box-shadow:0 14px 34px rgba(8,63,74,.28);font-size:15px}
+.sheet div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid #d5e4e3}
+.sheet .t{font-weight:700;font-size:19px;border:0}.sheet small{font-size:13px;color:#40616a}
+@media(max-width:620px){.job{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
